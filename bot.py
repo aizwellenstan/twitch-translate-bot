@@ -10,7 +10,7 @@ import certifi
 import deepl
 import yaml
 
-CONFIG_PATH = Path(__file__).parent / "config-v3.yaml"
+CONFIG_PATH = Path(__file__).parent / "config.yaml"
 
 DeepLClientClass = getattr(deepl, "Translator", None) or getattr(deepl, "DeepLClient", None)
 if DeepLClientClass is None:

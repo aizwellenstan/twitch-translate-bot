@@ -1,0 +1,16 @@
+twitch:
+  channel_login: "arijisann"
+  username: "arijisann-translate" #好きにしていい
+  oauth_token: "" #https://twitchtokengenerator.com/
+
+translator:
+  deepl_api_key: "" #https://www.deepl.com/ja/your-account/keys
+  target_lang: "JA"
+  post_to_chat: true
+  ignore_commands: true
+  ignore_links: true
+  skip_own_messages: false
+  skip_japanese: true
+  log_raw_messages: true
+  max_chat_len: 450
+  min_post_interval_sec: 5.0
